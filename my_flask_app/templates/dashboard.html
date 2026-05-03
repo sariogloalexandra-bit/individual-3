@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Личный кабинет</h2>
+<p><strong>Имя:</strong> {{ user.name }}</p>
+<p><strong>Email:</strong> {{ user.email }}</p>
+
+<!-- Встроенный дашборд -->
+<div style="margin-top: 20px;">
+    <h3>📊 Аналитика</h3>
+    <iframe 
+        src="http://localhost:5601/app/r/s/AhU2i" 
+        style="width: 100%; height: 600px; border: 1px solid #ccc; border-radius: 8px;">
+    </iframe>
+</div>
+
+<br>
+<a href="/logout" style="color: #666;">🚪 Выйти</a>
+{% endblock %}

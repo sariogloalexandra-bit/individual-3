@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Все пользователи</h2>
+{% if users %}
+<table>
+    <tr><th>ID</th><th>Имя</th><th>Email</th></tr>
+    {% for user in users %}
+    <tr><td>{{ user.id }}</td><td>{{ user.name }}</td><td>{{ user.email }}</td></tr>
+    {% endfor %}
+</table>
+{% else %}
+<p>Нет пользователей</p>
+{% endif %}
+{% endblock %}

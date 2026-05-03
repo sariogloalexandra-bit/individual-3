@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Все посты</h2>
+<a href="/posts/add" class="btn btn-primary">+ Создать пост</a>
+{% for post in posts %}
+<div style="border:1px solid #ddd; margin:10px 0; padding:15px;">
+    <h3>{{ post.title }}</h3>
+    <p>{{ post.content }}</p>
+    <small>Автор: {{ post.author.name }}</small>
+</div>
+{% endfor %}
+{% endblock %}

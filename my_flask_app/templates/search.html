@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Поиск пользователей</h2>
+<form method="GET">
+    <input type="text" name="q" placeholder="Введите имя или email...">
+    <button type="submit" class="btn btn-primary">Искать</button>
+</form>
+{% if users %}
+    <h3>Результаты:</h3>
+    <table>
+        <tr><th>Имя</th><th>Email</th></tr>
+        {% for user in users %}
+        <tr><td>{{ user.name }}</td><td>{{ user.email }}</td></tr>
+        {% endfor %}
+    </table>
+{% endif %}
+{% endblock %}

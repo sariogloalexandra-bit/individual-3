@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Добро пожаловать!</h1>
+<p>Это Flask приложение с подключением к базе данных.</p>
+{% if not session.user_id %}
+    <p><a href="/register" class="btn btn-primary">Зарегистрироваться</a> <a href="/login" class="btn btn-primary">Войти</a></p>
+{% endif %}
+{% endblock %}
